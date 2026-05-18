@@ -1,0 +1,14 @@
+{
+  "timeZone": "America/Chicago",
+  "exceptionLogging": "STACKDRIVER",
+  "runtimeVersion": "V8",
+  "dependencies": {
+    "libraries": [
+      {
+        "userSymbol": "ResourceFairLib",
+        "libraryId": "1qUtsJGZAlHigsjeCPnLWG5vQzN33Ma24DjZIlNu4ZJW4n1-y7u4QDkQd",
+        "version": "1"
+      }
+    ]
+  }
+}
