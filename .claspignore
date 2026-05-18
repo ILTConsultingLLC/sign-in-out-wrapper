@@ -2,5 +2,5 @@
 **
 
 # Allow only pushable files
-!src/*.js
-!src/appsscript.json
+!*.js
+!appsscript.json
